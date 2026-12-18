@@ -19,13 +19,43 @@ To write a Python program that demonstrates **operator overloading** by overload
 3. **Create Objects**:
    - Instantiate two objects `ob1` and `ob2` with values.
 
-4. **Use `<` Operator**:
+class A:
+    def __init__(self, a):
+        self.a = a
+
+    def __lt__(self, o):
+        if self.a < o.a:
+            return "ob1 is less than ob2"
+        else:
+            return "ob2 is less than ob1"
+
+ob1 = A(2)
+ob2 = A(3)
+
+print(ob1 < ob2)4. **Use `<` Operator**:
    - Use `print(ob1 < ob2)` to trigger the overloaded behavior.
 
 ---
 
 ## 💻 Program
+```
+class A:
+    def __init__(self, a):
+        self.a = a
 
+    def __lt__(self, o):
+        if self.a < o.a:
+            return "ob1 is less than ob2"
+        else:
+            return "ob2 is less than ob1"
+
+ob1 = A(2)
+ob2 = A(3)
+
+print(ob1 < ob2)
+```
 ## Output
+<img width="1255" height="497" alt="image" src="https://github.com/user-attachments/assets/d8c0ebe7-2972-49fb-8cf7-a6b33c4ef843" />
 
 ## Result
+thus the program is executed successfully
