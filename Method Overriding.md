@@ -30,7 +30,8 @@ for obj in (obj_goldfish, obj_hammerhead):
     obj.type()
 ```
 ## OUTPUT
-![Uploading image.png…]()
+<img width="1410" height="655" alt="image" src="https://github.com/user-attachments/assets/694e1606-6f46-4689-865a-975c30490fae" />
+
 
 ## RESULT
 thus the program executed successfully
